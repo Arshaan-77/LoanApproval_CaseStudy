@@ -60,7 +60,6 @@ The dataset contains the following features:
 
 4. Model Building  
    - Logistic Regression  
-   - Other ML models (if applied)  
 
 5. Model Evaluation  
    - Accuracy  
